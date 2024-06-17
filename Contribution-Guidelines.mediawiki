@@ -1,0 +1,31 @@
+Branch Naming Convention
+
+    Use the format: /features/{work item id}-{short-description}
+    Example: /features/1234-add-login-functionality
+
+Draft Pull Requests
+
+    Create a draft pull request for your branch to the main branch immediately.
+    Copy the acceptance criteria into the draft PR to remind you of the requirements.
+    Note: Active pull requests will re-run their verification build on every push, which might be premature for incremental changes.
+
+Pull Request Descriptions
+
+    Write informative and meaningful pull request descriptions.
+    PRs lacking meaningful information about their purpose will not be accepted.
+    The description will become the commit message if the PR uses squash completion.
+
+Merging Feature Branches
+
+    Prefer squash-merge when merging a feature branch.
+    Use non-squash merge only if the branch has multiple distinct changes that are beneficial to keep separate.
+    Non-squash merges are blocked by default. Contact a project administrator to override this restriction.
+
+Code Changes
+
+    Avoid making changes to unrelated code in a feature branch unless necessary for the feature to function properly.
+
+Commit Practices
+
+    Aim to push tidy commits with clear and informative messages.
+    While squash-merging can clean up commits, it is more practical to relax the squash-only rule if tidy commits are maintained from the start.
